@@ -1,0 +1,16 @@
+C:\Users\Dairon\Desktop\Semana02_Actividad\bin\Debug\Semana02_Actividad.exe.config
+C:\Users\Dairon\Desktop\Semana02_Actividad\bin\Debug\Semana02_Actividad.exe
+C:\Users\Dairon\Desktop\Semana02_Actividad\bin\Debug\Semana02_Actividad.pdb
+C:\Users\Dairon\Desktop\Semana02_Actividad\obj\Debug\Semana02_Actividad.csproj.AssemblyReference.cache
+C:\Users\Dairon\Desktop\Semana02_Actividad\obj\Debug\Semana02_Actividad.csproj.CoreCompileInputs.cache
+C:\Users\Dairon\Desktop\Semana02_Actividad\obj\Debug\Semana02_Actividad.exe
+C:\Users\Dairon\Desktop\Semana02_Actividad\obj\Debug\Semana02_Actividad.pdb
+C:\Users\Dairon\Desktop\Semana02_Actividad\obj\Debug\Semana02_Actividad.exe.config
+C:\Users\Dairon\Desktop\Dairon\Codigos\c#\Semana 2\Semana02_Actividad\bin\Debug\Semana02_Actividad.exe.config
+C:\Users\Dairon\Desktop\Dairon\Codigos\c#\Semana 2\Semana02_Actividad\bin\Debug\Semana02_Actividad.exe
+C:\Users\Dairon\Desktop\Dairon\Codigos\c#\Semana 2\Semana02_Actividad\bin\Debug\Semana02_Actividad.pdb
+C:\Users\Dairon\Desktop\Dairon\Codigos\c#\Semana 2\Semana02_Actividad\obj\Debug\Semana02_Actividad.csproj.AssemblyReference.cache
+C:\Users\Dairon\Desktop\Dairon\Codigos\c#\Semana 2\Semana02_Actividad\obj\Debug\Semana02_Actividad.exe.config
+C:\Users\Dairon\Desktop\Dairon\Codigos\c#\Semana 2\Semana02_Actividad\obj\Debug\Semana02_Actividad.csproj.CoreCompileInputs.cache
+C:\Users\Dairon\Desktop\Dairon\Codigos\c#\Semana 2\Semana02_Actividad\obj\Debug\Semana02_Actividad.exe
+C:\Users\Dairon\Desktop\Dairon\Codigos\c#\Semana 2\Semana02_Actividad\obj\Debug\Semana02_Actividad.pdb

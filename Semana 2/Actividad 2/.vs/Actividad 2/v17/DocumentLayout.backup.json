@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\Semana 2\\Actividad 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F631DB70-9FCF-4915-A951-5D5D4D0FF5B0}|Actividad 2.csproj|C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\Semana 2\\Actividad 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F631DB70-9FCF-4915-A951-5D5D4D0FF5B0}|Actividad 2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F631DB70-9FCF-4915-A951-5D5D4D0FF5B0}|Actividad 2.csproj|C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\Semana 2\\Actividad 2\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F631DB70-9FCF-4915-A951-5D5D4D0FF5B0}|Actividad 2.csproj|solutionrelative:nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F631DB70-9FCF-4915-A951-5D5D4D0FF5B0}|Actividad 2.csproj|c:\\users\\dairon\\desktop\\dairon\\codigos\\semana 2\\actividad 2\\listaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F631DB70-9FCF-4915-A951-5D5D4D0FF5B0}|Actividad 2.csproj|solutionrelative:listaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListaEnlazada.cs",
+              "DocumentMoniker": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\Semana 2\\Actividad 2\\ListaEnlazada.cs",
+              "RelativeDocumentMoniker": "ListaEnlazada.cs",
+              "ToolTip": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\Semana 2\\Actividad 2\\ListaEnlazada.cs",
+              "RelativeToolTip": "ListaEnlazada.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAcwFsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:40:42.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Nodo.cs",
+              "DocumentMoniker": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\Semana 2\\Actividad 2\\Nodo.cs",
+              "RelativeDocumentMoniker": "Nodo.cs",
+              "ToolTip": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\Semana 2\\Actividad 2\\Nodo.cs",
+              "RelativeToolTip": "Nodo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:40:26.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\Semana 2\\Actividad 2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\Semana 2\\Actividad 2\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:40:08.953Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

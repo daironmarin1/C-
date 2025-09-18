@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\c#\\Semana 2\\Nodos Pares e Impares\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D748CF8-9887-403C-ADB4-43C939301BF7}|Nodos Pares e Impares.csproj|c:\\users\\dairon\\desktop\\dairon\\codigos\\c#\\semana 2\\nodos pares e impares\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D748CF8-9887-403C-ADB4-43C939301BF7}|Nodos Pares e Impares.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D748CF8-9887-403C-ADB4-43C939301BF7}|Nodos Pares e Impares.csproj|C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\c#\\Semana 2\\Nodos Pares e Impares\\listaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D748CF8-9887-403C-ADB4-43C939301BF7}|Nodos Pares e Impares.csproj|solutionrelative:listaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D748CF8-9887-403C-ADB4-43C939301BF7}|Nodos Pares e Impares.csproj|C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\c#\\Semana 2\\Nodos Pares e Impares\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D748CF8-9887-403C-ADB4-43C939301BF7}|Nodos Pares e Impares.csproj|solutionrelative:nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListaEnlazada.cs",
+              "DocumentMoniker": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\c#\\Semana 2\\Nodos Pares e Impares\\ListaEnlazada.cs",
+              "RelativeDocumentMoniker": "ListaEnlazada.cs",
+              "ToolTip": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\c#\\Semana 2\\Nodos Pares e Impares\\ListaEnlazada.cs",
+              "RelativeToolTip": "ListaEnlazada.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T16:15:25.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Nodo.cs",
+              "DocumentMoniker": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\c#\\Semana 2\\Nodos Pares e Impares\\Nodo.cs",
+              "RelativeDocumentMoniker": "Nodo.cs",
+              "ToolTip": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\c#\\Semana 2\\Nodos Pares e Impares\\Nodo.cs",
+              "RelativeToolTip": "Nodo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T16:15:17.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\c#\\Semana 2\\Nodos Pares e Impares\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dairon\\Desktop\\Dairon\\Codigos\\c#\\Semana 2\\Nodos Pares e Impares\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwDsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T16:13:52.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

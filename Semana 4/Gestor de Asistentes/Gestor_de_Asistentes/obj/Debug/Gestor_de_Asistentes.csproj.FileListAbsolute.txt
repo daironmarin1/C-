@@ -1,0 +1,8 @@
+C:\Users\Dairon\Desktop\Gestor de Asistentes\Gestor_de_Asistentes\bin\Debug\Gestor_de_Asistentes.exe.config
+C:\Users\Dairon\Desktop\Gestor de Asistentes\Gestor_de_Asistentes\bin\Debug\Gestor_de_Asistentes.exe
+C:\Users\Dairon\Desktop\Gestor de Asistentes\Gestor_de_Asistentes\bin\Debug\Gestor_de_Asistentes.pdb
+C:\Users\Dairon\Desktop\Gestor de Asistentes\Gestor_de_Asistentes\obj\Debug\Gestor_de_Asistentes.csproj.AssemblyReference.cache
+C:\Users\Dairon\Desktop\Gestor de Asistentes\Gestor_de_Asistentes\obj\Debug\Gestor_de_Asistentes.csproj.CoreCompileInputs.cache
+C:\Users\Dairon\Desktop\Gestor de Asistentes\Gestor_de_Asistentes\obj\Debug\Gestor_de_Asistentes.exe
+C:\Users\Dairon\Desktop\Gestor de Asistentes\Gestor_de_Asistentes\obj\Debug\Gestor_de_Asistentes.pdb
+C:\Users\Dairon\Desktop\Gestor de Asistentes\Gestor_de_Asistentes\obj\Debug\Gestor_de_Asistentes.exe.config

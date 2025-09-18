@@ -1,0 +1,8 @@
+C:\Users\Dairon\Desktop\Pila-Semana5\Pila-Semana5\Ejercicio02\bin\Debug\Ejercicio02.exe.config
+C:\Users\Dairon\Desktop\Pila-Semana5\Pila-Semana5\Ejercicio02\bin\Debug\Ejercicio02.exe
+C:\Users\Dairon\Desktop\Pila-Semana5\Pila-Semana5\Ejercicio02\bin\Debug\Ejercicio02.pdb
+C:\Users\Dairon\Desktop\Pila-Semana5\Pila-Semana5\Ejercicio02\obj\Debug\Ejercicio02.csproj.AssemblyReference.cache
+C:\Users\Dairon\Desktop\Pila-Semana5\Pila-Semana5\Ejercicio02\obj\Debug\Ejercicio02.csproj.CoreCompileInputs.cache
+C:\Users\Dairon\Desktop\Pila-Semana5\Pila-Semana5\Ejercicio02\obj\Debug\Ejercicio02.exe
+C:\Users\Dairon\Desktop\Pila-Semana5\Pila-Semana5\Ejercicio02\obj\Debug\Ejercicio02.pdb
+C:\Users\Dairon\Desktop\Pila-Semana5\Pila-Semana5\Ejercicio02\obj\Debug\Ejercicio02.exe.config

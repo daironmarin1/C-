@@ -1,0 +1,8 @@
+C:\Users\UPN\source\repos\Pila-Semana5\EjercicioPilas\bin\Debug\EjercicioPilas.exe.config
+C:\Users\UPN\source\repos\Pila-Semana5\EjercicioPilas\bin\Debug\EjercicioPilas.exe
+C:\Users\UPN\source\repos\Pila-Semana5\EjercicioPilas\bin\Debug\EjercicioPilas.pdb
+C:\Users\UPN\source\repos\Pila-Semana5\EjercicioPilas\obj\Debug\EjercicioPilas.csproj.AssemblyReference.cache
+C:\Users\UPN\source\repos\Pila-Semana5\EjercicioPilas\obj\Debug\EjercicioPilas.csproj.CoreCompileInputs.cache
+C:\Users\UPN\source\repos\Pila-Semana5\EjercicioPilas\obj\Debug\EjercicioPilas.exe
+C:\Users\UPN\source\repos\Pila-Semana5\EjercicioPilas\obj\Debug\EjercicioPilas.pdb
+C:\Users\UPN\source\repos\Pila-Semana5\EjercicioPilas\obj\Debug\EjercicioPilas.exe.config

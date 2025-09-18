@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dairon\\Desktop\\Gestor de Asistentes\\Gestor_de_Asistentes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42ACA562-CE07-4020-9370-066EEE34694E}|Gestor_de_Asistentes.csproj|c:\\users\\dairon\\desktop\\gestor de asistentes\\gestor_de_asistentes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42ACA562-CE07-4020-9370-066EEE34694E}|Gestor_de_Asistentes.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42ACA562-CE07-4020-9370-066EEE34694E}|Gestor_de_Asistentes.csproj|C:\\Users\\Dairon\\Desktop\\Gestor de Asistentes\\Gestor_de_Asistentes\\listacircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42ACA562-CE07-4020-9370-066EEE34694E}|Gestor_de_Asistentes.csproj|solutionrelative:listacircular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42ACA562-CE07-4020-9370-066EEE34694E}|Gestor_de_Asistentes.csproj|C:\\Users\\Dairon\\Desktop\\Gestor de Asistentes\\Gestor_de_Asistentes\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42ACA562-CE07-4020-9370-066EEE34694E}|Gestor_de_Asistentes.csproj|solutionrelative:nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 146,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dairon\\Desktop\\Gestor de Asistentes\\Gestor_de_Asistentes\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dairon\\Desktop\\Gestor de Asistentes\\Gestor_de_Asistentes\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T05:32:48.134Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListaCircular.cs",
+              "DocumentMoniker": "C:\\Users\\Dairon\\Desktop\\Gestor de Asistentes\\Gestor_de_Asistentes\\ListaCircular.cs",
+              "RelativeDocumentMoniker": "ListaCircular.cs",
+              "ToolTip": "C:\\Users\\Dairon\\Desktop\\Gestor de Asistentes\\Gestor_de_Asistentes\\ListaCircular.cs",
+              "RelativeToolTip": "ListaCircular.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T16:18:31.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Nodo.cs",
+              "DocumentMoniker": "C:\\Users\\Dairon\\Desktop\\Gestor de Asistentes\\Gestor_de_Asistentes\\Nodo.cs",
+              "RelativeDocumentMoniker": "Nodo.cs",
+              "ToolTip": "C:\\Users\\Dairon\\Desktop\\Gestor de Asistentes\\Gestor_de_Asistentes\\Nodo.cs",
+              "RelativeToolTip": "Nodo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T16:18:19.911Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

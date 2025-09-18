@@ -1,0 +1,8 @@
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 1\codigo_c#_semana1\bin\Debug\codigo_c#_semana1.exe.config
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 1\codigo_c#_semana1\bin\Debug\codigo_c#_semana1.exe
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 1\codigo_c#_semana1\bin\Debug\codigo_c#_semana1.pdb
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 1\codigo_c#_semana1\obj\Debug\codigo_c#_semana1.csproj.AssemblyReference.cache
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 1\codigo_c#_semana1\obj\Debug\codigo_c#_semana1.csproj.CoreCompileInputs.cache
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 1\codigo_c#_semana1\obj\Debug\codigo_c#_semana1.exe
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 1\codigo_c#_semana1\obj\Debug\codigo_c#_semana1.pdb
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 1\codigo_c#_semana1\obj\Debug\codigo_c#_semana1.exe.config

@@ -1,0 +1,8 @@
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 2\Nodos Pares e Impares\bin\Debug\Nodos Pares e Impares.exe.config
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 2\Nodos Pares e Impares\bin\Debug\Nodos Pares e Impares.exe
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 2\Nodos Pares e Impares\bin\Debug\Nodos Pares e Impares.pdb
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 2\Nodos Pares e Impares\obj\Debug\Nodos Pares e Impares.csproj.AssemblyReference.cache
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 2\Nodos Pares e Impares\obj\Debug\Nodos Pares e Impares.csproj.CoreCompileInputs.cache
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 2\Nodos Pares e Impares\obj\Debug\Nodos Pares e Impares.exe
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 2\Nodos Pares e Impares\obj\Debug\Nodos Pares e Impares.pdb
+C:\Users\Dairon\Desktop\Dairon\Codigos\Semana 2\Nodos Pares e Impares\obj\Debug\Nodos Pares e Impares.exe.config
